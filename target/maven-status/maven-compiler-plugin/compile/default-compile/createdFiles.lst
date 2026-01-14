@@ -3,4 +3,5 @@ com\mycompany\calculadora_indice_masa_corporal\controller\interfaces\PrimaryCont
 module-info.class
 com\mycompany\calculadora_indice_masa_corporal\modelo\objetos\Persona.class
 com\mycompany\calculadora_indice_masa_corporal\App.class
+com\mycompany\calculadora_indice_masa_corporal\controller\usecase\ControladorPersona.class
 com\mycompany\calculadora_indice_masa_corporal\modelo\implementacion\Personas.class

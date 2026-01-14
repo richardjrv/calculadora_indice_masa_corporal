@@ -12,11 +12,11 @@
    <children>
       <Label layoutX="41.0" layoutY="6.0" prefHeight="17.0" prefWidth="115.0" text="Calculadora de IMC" />
       <Label layoutX="17.0" layoutY="69.0" text="Peso :" />
-      <Label layoutX="54.0" layoutY="148.0" text="__________________" />
-      <TextField layoutX="60.0" layoutY="34.0" prefHeight="25.0" prefWidth="107.0" promptText="En metros" />
-      <TextField layoutX="60.0" layoutY="65.0" prefHeight="25.0" prefWidth="107.0" promptText="En kilogramos" />
+      <Label fx:id="lbRespuesta" layoutX="54.0" layoutY="148.0" text="__________________" />
+      <TextField fx:id="txtAltura" layoutX="60.0" layoutY="34.0" prefHeight="25.0" prefWidth="107.0" promptText="En metros" />
+      <TextField fx:id="txtPeso" layoutX="60.0" layoutY="65.0" prefHeight="25.0" prefWidth="107.0" promptText="En kilogramos" />
       <Label layoutX="14.0" layoutY="38.0" text="Altura :" />
-      <Button layoutX="74.0" layoutY="113.0" mnemonicParsing="false" text="Calcular" />
+      <Button fx:id="primaryButton" layoutX="74.0" layoutY="113.0" mnemonicParsing="false" onAction="#capturaDatos" text="Calcular" />
       <ImageView fitHeight="172.0" fitWidth="261.0" layoutX="171.0" layoutY="25.0" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@images.png" />
