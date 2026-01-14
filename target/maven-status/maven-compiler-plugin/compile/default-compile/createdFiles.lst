@@ -1,0 +1,6 @@
+com\mycompany\calculadora_indice_masa_corporal\modelo\interfaces\IPersonas.class
+com\mycompany\calculadora_indice_masa_corporal\controller\interfaces\PrimaryController.class
+module-info.class
+com\mycompany\calculadora_indice_masa_corporal\modelo\objetos\Persona.class
+com\mycompany\calculadora_indice_masa_corporal\App.class
+com\mycompany\calculadora_indice_masa_corporal\modelo\implementacion\Personas.class
